@@ -1,7 +1,7 @@
 {
  "user": "Pratham1227-beep",
- "total": 165,
- "current_streak": 8,
+ "total": 166,
+ "current_streak": 9,
  "longest_streak": 32,
  "best_day": {
   "date": "2026-11-26",
@@ -21,7 +21,7 @@
   "2026-09": 41,
   "2026-10": 6,
   "2026-11": 81,
-  "2026-12": 8
+  "2026-12": 9
  },
  "days": [
   {
@@ -1866,6 +1866,11 @@
   },
   {
    "date": "2026-12-10",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-11",
    "count": 0,
    "level": 0
   }
